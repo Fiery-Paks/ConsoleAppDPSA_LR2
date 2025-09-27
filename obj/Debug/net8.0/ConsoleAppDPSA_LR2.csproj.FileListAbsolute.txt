@@ -1,0 +1,14 @@
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Структуры и алгоритмы обработки данных\ЛР\ЛР2\ConsoleAppDPSA_LR2\bin\Debug\net8.0\ConsoleAppDPSA_LR2.exe
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Структуры и алгоритмы обработки данных\ЛР\ЛР2\ConsoleAppDPSA_LR2\bin\Debug\net8.0\ConsoleAppDPSA_LR2.deps.json
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Структуры и алгоритмы обработки данных\ЛР\ЛР2\ConsoleAppDPSA_LR2\bin\Debug\net8.0\ConsoleAppDPSA_LR2.runtimeconfig.json
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Структуры и алгоритмы обработки данных\ЛР\ЛР2\ConsoleAppDPSA_LR2\bin\Debug\net8.0\ConsoleAppDPSA_LR2.dll
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Структуры и алгоритмы обработки данных\ЛР\ЛР2\ConsoleAppDPSA_LR2\bin\Debug\net8.0\ConsoleAppDPSA_LR2.pdb
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Структуры и алгоритмы обработки данных\ЛР\ЛР2\ConsoleAppDPSA_LR2\obj\Debug\net8.0\ConsoleAppDPSA_LR2.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Структуры и алгоритмы обработки данных\ЛР\ЛР2\ConsoleAppDPSA_LR2\obj\Debug\net8.0\ConsoleAppDPSA_LR2.AssemblyInfoInputs.cache
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Структуры и алгоритмы обработки данных\ЛР\ЛР2\ConsoleAppDPSA_LR2\obj\Debug\net8.0\ConsoleAppDPSA_LR2.AssemblyInfo.cs
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Структуры и алгоритмы обработки данных\ЛР\ЛР2\ConsoleAppDPSA_LR2\obj\Debug\net8.0\ConsoleAppDPSA_LR2.csproj.CoreCompileInputs.cache
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Структуры и алгоритмы обработки данных\ЛР\ЛР2\ConsoleAppDPSA_LR2\obj\Debug\net8.0\ConsoleAppDPSA_LR2.dll
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Структуры и алгоритмы обработки данных\ЛР\ЛР2\ConsoleAppDPSA_LR2\obj\Debug\net8.0\refint\ConsoleAppDPSA_LR2.dll
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Структуры и алгоритмы обработки данных\ЛР\ЛР2\ConsoleAppDPSA_LR2\obj\Debug\net8.0\ConsoleAppDPSA_LR2.pdb
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Структуры и алгоритмы обработки данных\ЛР\ЛР2\ConsoleAppDPSA_LR2\obj\Debug\net8.0\ConsoleAppDPSA_LR2.genruntimeconfig.cache
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Структуры и алгоритмы обработки данных\ЛР\ЛР2\ConsoleAppDPSA_LR2\obj\Debug\net8.0\ref\ConsoleAppDPSA_LR2.dll
